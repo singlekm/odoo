@@ -1,0 +1,19 @@
+[submodule "documentation"]
+	path = documentation
+	url = https://github.com/singlekm/documentation.git
+	branch = 20.0
+
+[submodule "owl"]
+	path = owl
+	url = https://github.com/singlekm/owl.git
+	branch = master
+
+[submodule "docker"]
+	path = docker
+	url = https://github.com/singlekm/docker.git
+	branch = master
+
+[submodule "OpenUpgrade"]
+	path = OpenUpgrade
+	url = https://github.com/singlekm/OpenUpgrade.git
+	branch = 19.0
