@@ -1,0 +1,64 @@
+{
+  "page_format": "16:9",
+  "page_size_points": [
+    960,
+    540
+  ],
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "png": "01-workspace-overview.png",
+      "original_pixels": [
+        1672,
+        941
+      ],
+      "pdf": "odoo-feature-infographics-16x9.pdf#page=1",
+      "sha256": "2872dd34094f3a337c88cf95d90fa0e1567d271b6d22abcdc1875d46158a7f6f"
+    },
+    {
+      "png": "02-odoo-business-features.png",
+      "original_pixels": [
+        1672,
+        941
+      ],
+      "pdf": "odoo-feature-infographics-16x9.pdf#page=2",
+      "sha256": "4264783d715dfd51146714803a96942b811c926001086598f36a1646d302a227"
+    },
+    {
+      "png": "03-documentation-features.png",
+      "original_pixels": [
+        1672,
+        941
+      ],
+      "pdf": "odoo-feature-infographics-16x9.pdf#page=3",
+      "sha256": "35bb91e6a26b5540478e3a25cb1b30c2de12a95962429cbd7235f08b23c23a56"
+    },
+    {
+      "png": "04-owl-interface-features.png",
+      "original_pixels": [
+        1672,
+        941
+      ],
+      "pdf": "odoo-feature-infographics-16x9.pdf#page=4",
+      "sha256": "f801a1a6e05d902757807eae5178655664d1a284f68bab1436dfd33fa652f4c6"
+    },
+    {
+      "png": "05-docker-container-features.png",
+      "original_pixels": [
+        1672,
+        941
+      ],
+      "pdf": "odoo-feature-infographics-16x9.pdf#page=5",
+      "sha256": "5e2f1452f14f2ee5589378abc35428a6668e70f1c39a0c8c3b5a9a04e4fd7356"
+    },
+    {
+      "png": "06-openupgrade-migration-features.png",
+      "original_pixels": [
+        1672,
+        941
+      ],
+      "pdf": "odoo-feature-infographics-16x9.pdf#page=6",
+      "sha256": "4882a63a1ff5e4180cf520afc839de80158f59f9ba482908e4490dbd2ee22363"
+    }
+  ]
+}

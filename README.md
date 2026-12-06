@@ -22,6 +22,28 @@ The main Odoo Apps include an [Open Source CRM](https://www.odoo.com/page/crm),
 Odoo Apps can be used as stand-alone applications, but they also integrate seamlessly so you get
 a full-featured [Open Source ERP](https://www.odoo.com) when you install several Apps.
 
+## Workspace feature overview
+
+Explore this fork's Odoo workspace and supporting projects:
+
+- [Feature overview and infographic gallery](workspace-overview/README.md)
+- [Complete 16:9 infographic PDF](workspace-overview/odoo-feature-infographics-16x9.pdf)
+- [Workspace setup and submodule instructions](ODOO-WORKSPACE.md)
+
+[![Odoo workspace overview](workspace-overview/01-workspace-overview.png)](workspace-overview/README.md)
+
+| Infographic | Focus |
+| --- | --- |
+| [Workspace overview](workspace-overview/01-workspace-overview.png) | Odoo and the four supporting projects |
+| [Odoo business features](workspace-overview/02-odoo-business-features.png) | Sales, operations, commerce, delivery, people, and billing |
+| [Documentation](workspace-overview/03-documentation-features.png) | Learning, development, and publishing |
+| [Owl](workspace-overview/04-owl-interface-features.png) | Components, reactive state, templates, plugins, and rendering |
+| [Docker](workspace-overview/05-docker-container-features.png) | Images, database connections, and persistent storage |
+| [OpenUpgrade](workspace-overview/06-openupgrade-migration-features.png) | Migration framework, scripts, and validation |
+
+The linked projects are source checkouts. Version and integration notes are included in the
+[overview](workspace-overview/README.md).
+
 ## Getting started with Odoo
 
 For a standard installation please follow the [Setup instructions](https://www.odoo.com/documentation/master/administration/install/install.html)
